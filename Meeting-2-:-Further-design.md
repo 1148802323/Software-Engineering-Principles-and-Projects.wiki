@@ -36,7 +36,7 @@ Assign Roles: Define clear roles for each team member, such as project manager, 
 Work Breakdown Structure (WBS): Break each role's responsibilities down into specific tasks and assignments, with deadlines and deliverables.
 Regular Meetings: Schedule regular check-ins to discuss progress, address challenges, and refine tasks based on ongoing development and feedback.
 
-6. Launch and BeBeta Testing**: Release a beta version to a limited audience to gather feedback on usability, bugs, and overall experience.
+6. Launch and BeBeta Testing: Release a beta version to a limited audience to gather feedback on usability, bugs, and overall experience.
 Marketing Strategy: Develop a marketing plan that includes social media promotion, content marketing, app store optimization (ASO), and possibly influencer partnerships.
 Continuous Improvement: After launch, continue to refine and update the app based on user feedback and evolving market trends.
 
