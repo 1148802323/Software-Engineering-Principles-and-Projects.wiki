@@ -12,7 +12,7 @@ Meeting content:
 Expanding on the initial directive, developing an app involves multiple key stages, from conceptualization to design, development, and deployment. Here's a more detailed guide on how to proceed with this directive:
 
 1. Conceptualization
-Identify the Core Purpose**: Determine what problem your app solves or what need it fulfills. Is it a productivity tool, a social media platform, a game, or something else?
+Identify the Core Purpose: Determine what problem your app solves or what need it fulfills. Is it a productivity tool, a social media platform, a game, or something else?
 Market Research: Investigate your competitors and target audience. What do users in your target market desire, and what are they currently using?
 Define the Unique Value Proposition (UVP): What makes your app stand out from the competition? Is it faster, easier to use, or does it offer unique features?
 
